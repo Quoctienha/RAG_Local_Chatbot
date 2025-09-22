@@ -1,0 +1,63 @@
+# ====================
+# Python cache / build
+# ====================
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.pyo
+*.pyd
+*.so
+build/
+dist/
+
+# ===========
+# Virtual env
+# ===========
+.venv/
+venv/
+ENV/
+env/
+*.env
+
+# ==============
+# IDE / Editor
+# ==============
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# ==========
+# Logs
+# ==========
+*.log
+
+# =======================
+# LangChain / Chroma data
+# =======================
+# Chroma DB persistence
+chroma_db/
+# Nếu bạn lưu vectordb ở folder khác, thêm nó vào
+vectorstore/
+db.sqlite3
+
+#pdf books
+pdf_books/
+
+# ============
+# Ollama cache
+# ============
+# Ollama models thường nằm ở ~/.ollama (ngoài project), 
+# không cần ignore trừ khi bạn copy vào repo
+ollama/
+
+# ============
+# Other
+# ============
+# Checkpoint, model download
+*.ckpt
+*.bin
+*.pt
+*.onnx
+

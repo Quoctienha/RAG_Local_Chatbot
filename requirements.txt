@@ -1,0 +1,14 @@
+#pip install -r requirements.txt
+langchain==0.3.27
+langchain-community==0.3.29
+pypdf==6.0.0
+cryptography==46.0.1
+chromadb==1.1.0
+ollama==0.5.4
+langchain-chroma==0.2.6
+langchain-ollama==0.3.8
+streamlit==1.49.1
+sentence-transformers==5.1.0
+pymupdf==1.26.4
+numpy==2.3.3
+python-dotenv==1.1.1
