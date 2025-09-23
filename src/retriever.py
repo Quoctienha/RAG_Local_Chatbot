@@ -10,6 +10,7 @@ def build_retriever(persist_dir=PERSIST_DIR, model_name=EMBED_MODEL):
     )
     return retriever
 
-def retrieve_docs(retriever, query):
+def retrieve_docs(query):
+    retriever = build_retriever() 
     docs = retriever.invoke(query)
     return docs

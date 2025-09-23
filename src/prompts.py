@@ -17,7 +17,3 @@ Bạn là trợ lý thông minh chuyên trả lời dựa trên dữ liệu từ
 
 **Trả lời:**
 """
-
-#**Chat history (đối thoại trước đây):**
-#{chat_history}
-
